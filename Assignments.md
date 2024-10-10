@@ -36,6 +36,8 @@ In this assignment we are going to develop a [Pulse-Width Modulation (PWM)](http
 
 4. Connect the PWM module to the *pwm_o* ports (requires to uncomment *PWM DAC* section in [redpitaya-125-14.xdc](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sdc/redpitaya-125-14.xdc)) and verify on an oscilloscope that the you can use PWM in combination with the integrated low-pass filter to generate an analogue output.
 
+5. (Advanced) Have a look at this [lecture](https://www.fpga4fun.com/PWM_DAC.html) on PWM and 1-bit DACs and compare your PWM core with a Sigma-Delta modulator. For example, your could drive one LED with your PWM core an another with Sigma-Delta core. Using the same base modulation frequency, the Sigma-Delta modulator should return a much smoother response (higher bandwidth).
+
 **HINT** : If you have problems creating your own PWM module, see [pwm.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.vhd) or [pwm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.v).
 
 ## 3. Axi Stream Waveform Generator (Analog IO)
