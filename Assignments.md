@@ -151,6 +151,6 @@ In this assignment we are going to introduce a decimation logic that is capable 
 
 7. Try different DAC and ADC decimations and see how the acquired waveform gets effectively *streched* or *compressed*.
 
-
+8. (Advanced) Make a different use of the decimated output stream and use it to control a DDS instance. E.g. you can use the decimated stream it to to define the carrier amplitude and create coherent RF pulse trains. 
 
 
