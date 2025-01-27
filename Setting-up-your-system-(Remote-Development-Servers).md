@@ -6,7 +6,7 @@
 ***
 
 ## Access FPGA Server Control 
-* Navigate to [coming soon]()
+* Navigate to [coming soon...]()
 * Introduce your server tag and user password (see credentials cheat sheet below)
 * Select *Get Server State* and hit *Submit*
 * Inspect the response and keep the IP address (you will need it in the following sections)
