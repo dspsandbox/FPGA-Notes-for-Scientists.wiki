@@ -13,7 +13,7 @@
 * Use the *Start Server* and *Stop Server* options to start or stop your remote server
 
 ## Configure Redpitaya
-* Download the preconfigured SD card image from [Pynq-Redpitaya-125-14-3.0.1-preconfig.img](https://drive.google.com/file/d/12Qe6CwB-lKOjUyjOQ-NQwc00YPkJRAwn/view?usp=sharing) (alternative [link_1](https://drive.google.com/file/d/17WiI1mCv9eTTVGHGo3fez_zQdnnjUtIS/view?usp=sharing, https://drive.google.com/file/d/1csZfwhLKgWYGHgHCLfvjquEBodzM9taF/view?usp=sharing), [link_2](https://drive.google.com/file/d/17WiI1mCv9eTTVGHGo3fez_zQdnnjUtIS/view?usp=sharing)).
+* Download the preconfigured SD card image from [Pynq-Redpitaya-125-14-3.0.1-preconfig.img](https://drive.google.com/file/d/12Qe6CwB-lKOjUyjOQ-NQwc00YPkJRAwn/view?usp=sharing) (alternative download [link_1](https://drive.google.com/file/d/17WiI1mCv9eTTVGHGo3fez_zQdnnjUtIS/view?usp=sharing), [link_2](https://drive.google.com/file/d/1csZfwhLKgWYGHgHCLfvjquEBodzM9taF/view?usp=sharing)).
 * Flash the SD card (min 16GB). Instructions for writing SD card images can be found in [pynq-doc](https://pynq.readthedocs.io/en/v3.0.0/appendix/sdcard.html) and [redpitaya-doc](https://redpitaya.readthedocs.io/en/latest/quickStart/SDcard/SDcard.html#download-and-install-the-sd-card-image).
 * Once SD card has been flashed, insert it into your PC and open the PYNQ partition. Edit the *boot.py* file and put your server's IP address into line 4:
    ```
