@@ -117,7 +117,7 @@ In this assignment we are going to use the [Vivado DDS compiler](https://docs.xi
       6. Configure the frequency, phase and amplitudes to generate Square, Triangular... waveforms. To this end, have a look at the [Table of common Fourier series](https://en.wikipedia.org/wiki/Fourier_series#Table_of_common_Fourier_series)
 
 
-## 4. DMA & Decimation (Analog IO)
+## 5. DMA & Decimation (Analog IO)
 In this assignment we are going to introduce a decimation logic that is capable of effectively slowing down an AXI Stream data flow.
 
 1. Create a new VHDL / Verilog module with the following ports:
