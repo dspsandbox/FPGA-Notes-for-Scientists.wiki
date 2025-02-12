@@ -41,7 +41,7 @@ In this assignment we are going to develop a [Pulse-Width Modulation (PWM)](http
 **HINT** : If you have problems creating your own PWM module, see [pwm.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.vhd) or [pwm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.v).
 
 ## 3. Axi Stream Waveform Generator (Analog IO)
-The AXI Stream interface is the golden standard for **continuous data flows**. A comprehensive introduction to this interface type can be found [here](https://lauri.xn--vsandi-pxa.com/hdl/zynq/axi-stream.html).
+The AXI Stream interface is the golden standard for **continuous data flows**. A comprehensive introduction to this interface type can be found [here](https://www.youtube.com/watch?v=GyYmSZZor1s&t=223s).
 
 The most commonly used signals for an AXI stream interface are:
 
