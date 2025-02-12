@@ -61,7 +61,7 @@ After creating a new project, we have to add the IP repository that has been cre
 ### AXI stream offset module
 
 ***
-:information_source: If this is first time you are dealing with an AXI stream interface, I recommend to go over [this](http://fpgasite.blogspot.com/2017/07/xilinx-axi-stream-tutorial-part-1.html) blog. For more details, you can have a look at the [AXI Reference Guide UG761](https://www.xilinx.com/support/documentation/ip_documentation/ug761_axi_reference_guide.pdf).
+:information_source: If this is first time you are dealing with an AXI stream interface, I recommend you to watch the first minutes of [this](https://www.youtube.com/watch?v=GyYmSZZor1s&t=223s) chapter of *FPGAs for Beginners*. For more details, you can have a look at the [AXI Reference Guide UG761](https://www.xilinx.com/support/documentation/ip_documentation/ug761_axi_reference_guide.pdf).
 ***
 
 * Within the left panel go to *Project Manager --> Add sources* and select  *Add or create design sources*.
