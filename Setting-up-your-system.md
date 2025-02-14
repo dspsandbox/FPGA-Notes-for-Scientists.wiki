@@ -18,7 +18,7 @@ To be able to generate your custom FPGA designs, it is recommended to use a boar
 * Navigate to [FPGA-Notes-for-Scientists/board_files](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/board_files) and copy the *redpitaya-125-14* folder.
 * Navigate to *\<Vivado-Install-Path\>/data/boards*
 * Create (if it does not exist yet) a directory named *board_files* 
-* Paste into *\<Vivado-Install-Path\>/data/boards/board_files* the copied *redpitaya-125-14* folder. 
+* Paste into it the copied *redpitaya-125-14* folder. 
 
 ## Prepare your Redpitaya-125-14
 ###  SD card image
