@@ -39,6 +39,16 @@
 * You should be prompted to the PYNQ Jupyter Notebook welcome page (password: see credentials cheat sheet below).
 <img src="https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/doc/Setting-up-your-system/welcome.png" width="1200"/>
 
+***
+
+:information_source: The FPGA and AWS server are linked through a private VPN connection. The VPN typically works fine when connecting the Redpitaya to your router at home but might be blocked by the firewall of your university/work. In this case, please contact your IT department to:
+* Enable outgoing UDP traffic to X.X.X.X:51820, where X.X.X.X is your AWS server public IP address
+* Enable incoming UDP traffic from X.X.X.X on port 21841. 
+
+For more details have a look the Wireguard [VPN client configuration file](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sys/resources/wg/client/wg0.conf ) that is included in the preconfigured OS of this course.
+
+***
+
 ## Create and share RSA key pair
 We will generate an RSA key pair that will prevent you from using passwords in your SSH and SCP commands:
 * Open a command line terminal (Ubuntu Applications Menu)
