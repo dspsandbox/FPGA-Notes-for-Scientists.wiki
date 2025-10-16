@@ -25,7 +25,7 @@ In this tutorial we are going to demonstrate how to blink the LEDs of your Redpi
 * Open Vivado and click on *Create Project* and hit _Next_.
 <img src="https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/doc/LED-blink/startVivado.PNG" width="450"/>
 
-* Set the name of the new project (e.g. _LED_blink_) and hit _Next_.
+* Set the name of the new project (e.g. _LED_blink_) and hit _Next_. Please avoid blank spaces in your project name.
 <img src="https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/doc/LED-blink/newProject.PNG" width="450"/>
 
 * Use the default project type (_RTL Project_) and hit _Next_.
