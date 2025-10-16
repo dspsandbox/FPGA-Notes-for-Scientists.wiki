@@ -71,7 +71,42 @@ In this assignment we are going to convert the previously used counter and PWM m
 4. Repeat steps (1)-(3) for the PWM module. Note that you will have to slightly change the output logic, since *pwm_o = 1* and *pwm_o = 0* should be mapped to *<interface_name>_tdata = "01111111111111"* (binary representation of max 16-bit integer) and *<interface_name>_tdata = "1000000000000000"* (binary representation of min 16-bit integer). Once connected to the DAC of your Redpitaya, you should see square waveforms on your oscilloscope.
 
 **HINT** : If you have problems creating your own axis stream saw-tooth module, see [test_waveform.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/test_wave.vhd) or [test_waveform.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/test_wave.v).
-.
+
+---
+
+5. (Advanced) Create a BRAM-based configurable delay line between ADC and DAC of the analog echo.
+
+5.1. Create a new IP instance of type _Block Memory Generator_.
+
+5.2. Edit the IP:
+  - Under _Basic_ tab:
+    - Mode: Stand Alone
+    - Memory Type: True Dual Port RAM
+  - Under _Port A Option_:
+    - Write Width: 16
+    - Write Depth: Maximum delay in clk cycles (e.g. 8192 corresponds to 65.5us)
+
+5.3. Create a Verilog/VHDL module that controls the _BRAM_PORTA_ and _BRAM_PORTB_ subports and has ans AXI Stream input interface and an AXI Stream output interface:
+  - _addra_ and _addrb_ are driven by a continuously increasing counter with a configurable offset between them 
+  - _clka_ and _clkb_ are tied to 1
+  - _dina_ is connected to the __tdata_ subport of the AXI Stream input interface. _dinb_ is tied to 0.
+  - _douta_ is left disconnected and _doutb_ is connected to __tdata_ subport of the AXI Stream output.
+  - _ena_ and _enb_ are tied to 1 
+  - _wea_ is tied to 1 and _web_ is tied to 0
+  - _tvalid_ subport of the AXI Stream output interface is tied to 1 (for simplicity we assume that all clock cycles hold valid data, which is true for the ADC & DAC).
+
+5.4. Instantiate your Verilog/VHDL module in your Vivado block design, connect it to your Block Memory Generator instance and to the ADC output and DAC input.
+
+5.5. Instantiate a Register Bank IP that provides the configurable counter offset for your Verilog/VHDL module
+
+5.6. (Optional) Drive the 2nd channel of your DAC with the _test_wave_ module. Only required if you do not want to use an external function generator when testing the design in step 5.8.
+
+5.7. Create design wrapper and build bitstream.
+
+5.8. Test your analog delay module with a Jupyter Notebook that allows you to configure the counter offset. Inspect on your scope the in/out delay of your Redpitaya.
+
+ 
+
 
 
 ## 4. DDS (Analog IO)
