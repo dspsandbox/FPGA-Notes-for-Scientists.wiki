@@ -15,7 +15,7 @@
 ## Configure Redpitaya
 * Download the preconfigured SD card image from [Pynq-Redpitaya-125-14-3.0.1-preconfig.img](https://drive.google.com/file/d/12Qe6CwB-lKOjUyjOQ-NQwc00YPkJRAwn/view?usp=sharing) (alternative download [link](https://1drv.ms/u/c/d86684562d90edde/EQM_ZJ1_Sj1IvX3CTn_0fR8B7v1at0Q9STS5I3a6ZT_kHw?e=64Y1uu)).
 * Flash the SD card (min 16GB). Instructions for writing SD card images can be found in [pynq-doc](https://pynq.readthedocs.io/en/v3.0.0/appendix/sdcard.html) and [redpitaya-doc](https://redpitaya.readthedocs.io/en/latest/quickStart/SDcard/SDcard.html#download-and-install-the-sd-card-image).
-* Once SD card has been flashed, insert it into your PC and open the PYNQ partition. Edit the content of *boot.py* file to become [https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sys/resources/boot/boot.py](boot.py).
+* Once SD card has been flashed, insert it into your PC and open the PYNQ partition. Copy-paste the content from [boot.py](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sys/resources/boot/boot.py) into the *boot.py* file within your PYNQ partition (previous contents of *boot.py* should be fully erased).
 * Put your server's IP address into line 5:
    ```
    server_address = None   #Change to server IP, e.g. "49.54.1.101"
