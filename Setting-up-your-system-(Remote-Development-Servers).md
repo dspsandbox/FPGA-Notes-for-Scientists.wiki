@@ -9,7 +9,7 @@
 * Navigate to [http://51.94.77.149:8000](http://51.94.77.149:8000)
 * Introduce your server tag and user password (see credentials cheat sheet below)
 * Select *Get Server State* and hit *Submit*
-* Inspect the response and keep the IP address (you will need it in the following sections)
+* Inspect the response and keep the IP address (__you will need it in the following sections__)
 * Use the *Start Server* and *Stop Server* options to start or stop your remote server
 
 ## Configure Redpitaya
@@ -18,7 +18,7 @@
 * Once SD card has been flashed, insert it into your PC and open the PYNQ partition. Copy-paste the content from [boot.py](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sys/resources/boot/boot.py) into the *boot.py* file within your PYNQ partition (previous contents of *boot.py* should be fully erased).
 * Put your server's IP address into line 5:
    ```
-   server_address = None   #Change to server IP, e.g. "49.54.1.101"
+   server_address = None   #Change to server IP address obtained in previous section, e.g. "49.54.1.101"
    ```
 * (Optional) If required, edit the FPGA network parameters to assign a static IP address. Otherwise, DHCP is used.
 * Save and eject SD card
