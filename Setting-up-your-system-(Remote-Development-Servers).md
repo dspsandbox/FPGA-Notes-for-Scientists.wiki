@@ -20,7 +20,7 @@
    ```
    server_address = None   #Change to server IP address obtained in previous section, e.g. "49.54.1.101"
    ```
-* (Optional) If required, edit the FPGA network parameters to assign a static IP address. Otherwise, DHCP is used.
+* (Optional) If required, edit the FPGA network parameters within *boot.py* to assign a static IP address. Otherwise, DHCP will be used.
 * Save and eject SD card
 * Insert SD card into your Redpitaya (should be powered down)
 * Use an ethernet cable to connect your Redpitaya to the your router/switch (with access to internet)
