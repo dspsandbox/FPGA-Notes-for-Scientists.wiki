@@ -15,10 +15,11 @@
 ## Configure Redpitaya
 * Download the preconfigured SD card image from [Pynq-Redpitaya-125-14-3.0.1-preconfig.img](https://drive.google.com/file/d/12Qe6CwB-lKOjUyjOQ-NQwc00YPkJRAwn/view?usp=sharing) (alternative download [link](https://1drv.ms/u/c/d86684562d90edde/EQM_ZJ1_Sj1IvX3CTn_0fR8B7v1at0Q9STS5I3a6ZT_kHw?e=64Y1uu)).
 * Flash the SD card (min 16GB). Instructions for writing SD card images can be found in [pynq-doc](https://pynq.readthedocs.io/en/v3.0.0/appendix/sdcard.html) and [redpitaya-doc](https://redpitaya.readthedocs.io/en/latest/quickStart/SDcard/SDcard.html#download-and-install-the-sd-card-image).
-* Once SD card has been flashed, insert it into your PC and open the PYNQ partition. Edit the *boot.py* file and put your server's IP address into line 4:
+* Once SD card has been flashed, insert it into your PC and open the PYNQ partition. Edit the *boot.py* file and put your server's IP address into line 5:
    ```
-   server_ip = "X.X.X.X"   #CHANGE TO SERVER IP
+   server_address = None   #Change to server IP, e.g. "49.54.1.101"
    ```
+* (Optional) If required also edit the FPGA network parameters (if not specified, eth0 interface will use DHCP).
 * Save and eject SD card
 * Insert SD card into your Redpitaya (should be powered down)
 * Use an ethernet cable to connect your Redpitaya to the your router/switch (with access to internet)
