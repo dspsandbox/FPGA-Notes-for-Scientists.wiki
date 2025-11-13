@@ -19,7 +19,7 @@
    ```
    server_address = None   #Change to server IP, e.g. "49.54.1.101"
    ```
-* (Optional) If required also edit the FPGA network parameters (if not specified, eth0 interface will use DHCP).
+* (Optional) If required, edit the FPGA network parameters to assign a static IP address. Otherwise, DHCP is used.
 * Save and eject SD card
 * Insert SD card into your Redpitaya (should be powered down)
 * Use an ethernet cable to connect your Redpitaya to the your router/switch (with access to internet)
