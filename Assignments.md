@@ -70,7 +70,7 @@ In this assignment we are going to convert the previously used counter and PWM m
 
 4. Connect the generated module to the DAC of your Redpitaya and observe on an oscilloscope the generated analog waveform. You should observe a saw-tooth waveform.
 
-5. Repeat steps (1)-(4) for a triangular waveform generator with configurable period.
+5. Repeat steps (1)-(5) for a triangular waveform generator with configurable period.
 
 **HINT** : If you have problems creating your own axis stream saw-tooth module, see [test_waveform.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/test_wave.vhd) or [test_waveform.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/test_wave.v).
 
