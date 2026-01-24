@@ -48,6 +48,8 @@
 
 For more details have a look the Wireguard [VPN client configuration file](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sys/resources/wg/client/wg0.conf ) that is included in the preconfigured OS of this course.
 
+* If the issue persist, please have a look at the [Common Pitfalls](#common-pitfalls) section
+
 ***
 
 ## Create and share RSA key pair
@@ -88,8 +90,19 @@ Overlays are file bundles created around a custom FPGA image, which include the 
 | Remote Server (RDP) | *ubuntu* | *top_secret*|
 | FPGA Server Ctrl | tag sent via e-mail | pwd sent via e-mail|
 
+## Common Pitfalls 
 
+* FPGA type: this course only supports the Redpitaya-125-14 (125-10 is not compatible)
 
+* Correct server IP address within boot.py (see instructions). Remember to add the quotation marks when writing the server IP address in server_address = "X.X.X.X"   #CHANGE TO YOUR SERVER IP
 
+* Power the Redpitaya with the provided 5V power supply or a reliable USB-3 charger  (some phone charger do not provide sufficient current). Remember to connect the micro-usb cable to the PWR port of your Redpitaya. 
+
+* Internet connectivity issue. Make sure your Redpitaya is connected with an Ethernet cable to a router that has internet access.
+If you are at work/university, the VPN might be blocked by a firewall (see note below [Verify Connectivity](#verify-connectivity))
+ 
+* Downloaded SD card image integrity. The md5sum of Pynq-Redpitaya-125-14-3.0.1-preconfig.img yields 8492ee47f0d3dcdb7e91fa98f5b4d2d8. In the past I have seen that sometimes the flashed SD card image is corrupt and that you have to flash it again
+
+* If none of these solve the issue I recommend you to use a 2nd micro-usb connector, connect it to the CON port and have a look at the serial console (instructions [here](https://redpitaya.readthedocs.io/en/latest/developerGuide/software/console/console/console.html)). It is quite useful to monitor the serial console while power cycling the board and see if the boot process gets stacked at some point. For example a corrupt SD card image often leads to a "kernel panic" during boot.
 
  
