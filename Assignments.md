@@ -88,7 +88,7 @@ In this assignment we are going to convert the previously used counter and PWM m
 
 3. Create a Verilog/VHDL module that controls the _BRAM_PORTA_ and _BRAM_PORTB_ subports and has ans AXI Stream input interface and an AXI Stream output interface:
   - _addra_ and _addrb_ are driven by a continuously increasing counter with a configurable offset between them 
-  - _clka_ and _clkb_ are tied to 1
+  - _clka_ and _clkb_ are tied to clk_125
   - _dina_ is connected to the __tdata_ subport of the AXI Stream input interface. _dinb_ is tied to 0.
   - _douta_ is left disconnected and _doutb_ is connected to __tdata_ subport of the AXI Stream output.
   - _ena_ and _enb_ are tied to 1 
