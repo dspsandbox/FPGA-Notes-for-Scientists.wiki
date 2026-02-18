@@ -36,9 +36,11 @@ In this assignment we are going to develop a [Pulse-Width Modulation (PWM)](http
 
 4. Connect the PWM module to the *pwm_o* ports (requires to uncomment *PWM DAC* section in [redpitaya-125-14.xdc](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sdc/redpitaya-125-14.xdc)) and verify on an oscilloscope that the you can use PWM in combination with the integrated low-pass filter to generate an analogue output.
 
+**HINT** : If you have problems creating your own PWM module, see [pwm.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.vhd) or [pwm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.v).
+
 5. (Advanced) Have a look at this [lecture](https://www.fpga4fun.com/PWM_DAC.html) on PWM and 1-bit DACs and compare your PWM core with a Sigma-Delta modulator. Drive one LED with your PWM core an another with a Sigma-Delta core. Using the same base modulation frequency, the Sigma-Delta modulator should return a much smoother response (higher bandwidth).
 
-**HINT** : If you have problems creating your own PWM module, see [pwm.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.vhd) or [pwm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.v).
+**HINT** : Example codes for a direct comparison between 8 bit PWM, SDM can be found in [pwm_8bit.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm_8bit.v), [sdm_8bit.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/sdm_8bit.v) and [tb_pwm_sdm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sim/assignments/tb_pwm_sdm.v).
 
 ## 3. Axi Stream Waveform Generator (Analog IO)
 The AXI Stream interface is the golden standard for **continuous data flows**. A comprehensive introduction to this interface type can be found [here](https://www.youtube.com/watch?v=GyYmSZZor1s&t=223s).
@@ -105,6 +107,7 @@ In this assignment we are going to convert the previously used counter and PWM m
 
 8. Test your analog delay module with a Jupyter Notebook that allows you to configure the counter offset. Inspect on your scope the in/out delay of your Redpitaya.
 
+**HINT**: Please see [bram_delay_ctrl.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/bram_delay_ctrl.v) for a working example of the required BRAM control module.
  
 
 
