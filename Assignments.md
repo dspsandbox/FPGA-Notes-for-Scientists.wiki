@@ -140,11 +140,12 @@ In this assignment we are going to use the [Vivado DDS compiler](https://docs.xi
 10. DDS multi-tone generation:
 
       1. Create 4 separate hierarchies containing:
-         * AXI4 Register Banks for *phase_inc*, *phase_off* and *amplitude*. 
          * DDS wrapper
          * Amplitude control
 
-      2. Use a separate AXI4 Register Bank to provide a common *phase_clr* to all hierarchies.
+      2. Use a AXI4 Register Bank to provide:
+          * Separate *phase_inc*, *phase_off* and *amplitude* for each hierarchy (tone)
+          * A common *phase_clr* to all hierarchies.
 
       3. Add the 4 *sin* outputs via a cascade of [stream_adder.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/stream_adder.vhd) or [stream_adder.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/stream_adder.v). Leave the 4 *cos* outputs disconnected. 
 
