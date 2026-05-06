@@ -24,7 +24,9 @@
 * Save and eject SD card
 * Insert SD card into your Redpitaya (should be powered down)
 * Use an ethernet cable to connect your Redpitaya to the your router/switch (with access to internet)
-* Power up your Redpitaya
+* Power up your Redpitaya 
+* Wait ~1 min (for network configuration to apply)
+* Power cycle Redpitaya (for restarting with updated network configuration)
 
 ***
 
