@@ -38,9 +38,13 @@ In this assignment we are going to develop a [Pulse-Width Modulation (PWM)](http
 
 **HINT** : If you have problems creating your own PWM module, see [pwm.vhd](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.vhd) or [pwm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm.v).
 
-5. (Advanced) Have a look at this [lecture](https://www.fpga4fun.com/PWM_DAC.html) on PWM and 1-bit DACs and compare your PWM core with a Sigma-Delta modulator. Drive one LED with your PWM core an another with a Sigma-Delta core. Using the same base modulation frequency, the Sigma-Delta modulator should return a much smoother response (higher bandwidth).
+5. Have a look at this [lecture](https://www.fpga4fun.com/PWM_DAC.html) on PWM and 1-bit DACs and compare your PWM core with a Sigma-Delta modulator. Drive one LED with your PWM core an another with a Sigma-Delta core. Using the same base modulation frequency, the Sigma-Delta modulator should return a much smoother response (higher bandwidth).
 
 **HINT** : Example codes for a direct comparison between 8 bit PWM, SDM can be found in [pwm_8bit.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/pwm_8bit.v), [sdm_8bit.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/hdl/assignments/sdm_8bit.v) and [tb_pwm_sdm.v](https://github.com/dspsandbox/FPGA-Notes-for-Scientists/blob/main/sim/assignments/tb_pwm_sdm.v).
+6. (Advanced) Smooth LED pendulum wave:
+ * Create a triangular waveform generator with configurable period and verify it via testbench or TCL stimulus file
+ * Connect the triangular waveform generator to your PWM or SDM module and verify that now the LED is continuously transitioning from bright to dark and vice-versa.
+ * Repeat the pendulum wave design but using this continuous driving of the 8 LEDs, the visual "wave" effect should be much clearer now.
 
 ## 3. Axi Stream Waveform Generator (Analog IO)
 The AXI Stream interface is the golden standard for **continuous data flows**. A comprehensive introduction to this interface type can be found [here](https://www.youtube.com/watch?v=GyYmSZZor1s&t=223s).
